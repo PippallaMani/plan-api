@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: 01_PLANS_API
+  datasource:
+    password: root
+    url: jdbc:mysql://localhost:3306/plans
+    username: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        show_sql: true
+        
+plan-api:
+  messages:
+    PlanSaveSucc: Plan saved successfully
+    PlanSaveFail: Plan Save Failed
+    PlanUpdateSucc: Plan updated successfully
+    PlanUpdateFail: Plan updated failed
+    PlanDeleteSucc: Plan deleted successfully
+    PlanDeleteFail: Plan deleted failed
+    PlanStatusChange: Plan Status chnaged susccessfully
+    PlanStatusChangeFail: Plan Status chnaged failed
+ 
